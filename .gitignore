@@ -1,0 +1,13 @@
+# Visual Studio user state and generated build output
+.vs/
+*.vcxproj.user
+*.suo
+Debug/
+Release/
+x64/
+Win32/
+
+# Out-of-source CMake builds
+/build/
+/cmake-build-*/
+/out/
